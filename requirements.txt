@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+ollama
+qdrant-client[fastembed]
+llama-index-core
+llama-index-vector-stores-qdrant
+llama-index-embeddings-fastembed
+python-dotenv
+google-api-python-client
+google-auth-httplib2
+google-auth-oauthlib
+pydantic
+httpx

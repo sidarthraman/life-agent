@@ -1,0 +1,15 @@
+# Environment
+.env
+
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.Python
+
+# Qdrant data
+data/
+
+# macOS
+.DS_Store
